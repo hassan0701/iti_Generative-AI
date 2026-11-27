@@ -1,0 +1,17 @@
+{
+  "prompt": "Explain KNN",
+  "model": "gpt-6-luna",
+  "completion_id": "chatcmpl-Eop0CJMNtYt7nCY9385H1loetYapf",
+  "service_tier": "default",
+  "finish_reason": "stop",
+  "reply": "**K-nearest neighbors (KNN)** is a simple machine-learning method that makes predictions by looking at the most similar examples in its data.\n\n### How it works\n\n1. Choose a number of neighbors, **K**.\n2. For a new data point, measure its distance from the training examples.\n3. Find the **K closest** examples.\n4. Use those neighbors to make a prediction:\n   - **Classification:** choose the most common label among them.\n   - **Regression:** average their numerical values.\n\n**Example:** To classify a fruit, KNN might compare its size and color with known fruits. If the 5 closest examples are mostly apples, it predicts “apple.”\n\n### Choosing K\n\n- A **small K** can be sensitive to noise.\n- A **large K** gives smoother predictions but may miss local patterns.\n- For classification, an odd K can help avoid tied votes.\n\n### Practical considerations\n\nKNN is easy to understand and doesn’t require much training, but prediction can be slow on large datasets. Because it relies on distances, features should usually be **scaled** so that large-valued features don’t dominate. It can also struggle when there are many features—a problem known as the **curse of dimensionality**.",
+  "usage": {
+    "input_tokens": 9,
+    "cached_input_tokens": 0,
+    "uncached_input_tokens": 9,
+    "output_tokens": 304,
+    "reasoning_tokens": 41,
+    "total_tokens": 313,
+    "estimated_cost_usd": "0.000152900"
+  }
+}
